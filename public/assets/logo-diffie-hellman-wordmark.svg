@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" fill="none">
+  <defs>
+    <linearGradient id="wmBlue" x1="12" y1="16" x2="62" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="wmEmerald" x1="40" y1="16" x2="90" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="wmGold" x1="50" y1="32" x2="50" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <circle cx="36" cy="48" r="24" stroke="url(#wmBlue)" stroke-width="8.5"/>
+  <circle cx="64" cy="48" r="24" stroke="url(#wmEmerald)" stroke-width="8.5"/>
+  <path d="M45 25.8 A24 24 0 0 1 59.1 41.2" stroke="url(#wmBlue)" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M50 32 L59 48 L50 64 L41 48 Z" fill="url(#wmGold)" stroke="#FAF9F5" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="50" cy="46.2" r="2.8" fill="#111318"/>
+  <path d="M48.8 48 L51.2 48 L51.8 53.5 L48.2 53.5 Z" fill="#111318"/>
+  <text x="106" y="49" fill="#111318" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6">Diffie-Hellman</text>
+  <text x="107" y="71" fill="#4B5563" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="12.5" font-weight="600" letter-spacing="0.4">KRIPTOGRAFI KUNCI PUBLIK • INTERACTIVE LAB</text>
+</svg>

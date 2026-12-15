@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="dhBlue" x1="16" y1="24" x2="76" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="dhEmerald" x1="52" y1="24" x2="112" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="dhGold" x1="64" y1="44" x2="64" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Left Key Ring (Anton - Private a) -->
+  <circle cx="46" cy="64" r="32" stroke="url(#dhBlue)" stroke-width="11"/>
+  <!-- Right Key Ring (Reza - Private b) -->
+  <circle cx="82" cy="64" r="32" stroke="url(#dhEmerald)" stroke-width="11"/>
+  <!-- Subtle interlocking over-arc so rings genuinely weave -->
+  <path d="M58 34.4 A32 32 0 0 1 76.8 55" stroke="url(#dhBlue)" stroke-width="11" stroke-linecap="round"/>
+  <!-- Golden Shared Secret Core (K = g^ab mod p) -->
+  <path d="M64 43 L76 64 L64 85 L52 64 Z" fill="url(#dhGold)" stroke="#FAF9F5" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Minimalist Keyhole Core -->
+  <circle cx="64" cy="61.5" r="3.8" fill="#111318"/>
+  <path d="M62.4 64 L65.6 64 L66.4 71 L61.6 71 Z" fill="#111318"/>
+</svg>

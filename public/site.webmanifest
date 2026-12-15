@@ -1,0 +1,14 @@
+{
+  "name": "Diffie-Hellman",
+  "short_name": "Diffie-Hellman",
+  "description": "Simulasi Interaktif Kriptografi Kunci Publik Diffie-Hellman",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
